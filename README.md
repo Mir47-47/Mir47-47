@@ -15,7 +15,3 @@
 - **[solidity-learning](https://github.com/Mir47-47/solidity-learning)** · Solidity 토큰·스테이킹 계약과 Hardhat 테스트
 - **[second-grade-algorithm](https://github.com/Mir47-47/second-grade-algorithm)** · 정렬·그래프 탐색·최단 경로 Python 실습
 - **[beakjun](https://github.com/Mir47-47/beakjun)** · 백준 Java 풀이 모음
-- **[git-practice](https://github.com/Mir47-47/git-practice)** · Git·GitHub 실습용 저장소 (포크)
-- **[OOD](https://github.com/Mir47-47/OOD)** · C++ Hello World 예제
-- **[Test](https://github.com/Mir47-47/Test)** · C# 콘솔 앱 테스트
-- **[demo](https://github.com/Mir47-47/demo)** · 빈 저장소
