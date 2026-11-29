@@ -1,43 +1,19 @@
 # Mir47-47
 
-## About Me
+충남대학교 인공지능학과 학부생이자 학부연구생입니다.
 
-I'm an undergraduate AI student and researcher at Chungnam National University. My interests span machine learning, deep learning, and generative AI. I build software projects that apply large language models (LLMs) to practical problems.
+## 연구 관심사
 
-## Research Interests
+배포 이후에도 경험을 통해 학습하고 환경에 적응하는 AI에 관심이 있습니다. 지속 학습, 테스트 시점 학습, 신경망 메모리, 자기 개선형 AI와 LLM을 탐구합니다.
 
-- Continual learning and adaptive AI
-- Neural memory systems and test-time learning
-- Self-improving AI and large language models
+## 대표 프로젝트
 
-My long-term research interest is in AI systems that learn from experience and adapt after deployment. I'm interested in whether those systems could use experience to improve their own learning strategies and, eventually, their model architectures.
+**충남대 캠퍼스 챗봇**은 학내 생활 질문을 다섯 유형으로 분류하고, 공식 자료를 조회해 답변하는 과제 프로젝트입니다. TF-IDF·로지스틱 회귀, llama.cpp 기반 Qwen 추론, Gradio를 사용했습니다. [Crawling_chatbot 저장소](https://github.com/Mir47-47/Crawling_chatbot)
 
-## Featured Projects
+## 알고리즘 문제 풀이
 
-### CNU Campus Chatbot
+[백준 풀이 기록 (solved.ac)](https://solved.ac/dntjcks)
 
-A Korean-language question-answering chatbot for Chungnam National University, developed as a course project. It covers graduation requirements, university notices, academic schedules, dining menus, and campus transit.
+[![solved.ac 티어](https://mazassumnida.wtf/api/v2/generate_badge?boj=dntjcks)](https://solved.ac/dntjcks)
 
-- Routes questions into five intents using character n-gram TF-IDF and logistic regression, with semantic and rule-based corrections.
-- Retrieves evidence based on the predicted intent and generates answers with a Q6_K-quantized Qwen3.5-9B GGUF model running via llama.cpp.
-- Provides a Gradio interface and a pytest suite that runs without network access or a large language model.
-
-[View the Crawling_chatbot repository](https://github.com/Mir47-47/Crawling_chatbot)
-
-## Research and Publications
-
-As an undergraduate researcher, I'm interested in how to evaluate model adaptation over time. One question I'd like to study is how learning from new tasks affects performance on earlier ones.
-
-## Technical Skills
-
-- Python, scikit-learn, and text classification
-- Retrieval-augmented generation, local LLM inference with llama.cpp, and Gradio
-- Git, GitHub Actions, and pytest
-
-## Problem Solving
-
-I practice algorithmic problem solving on Baekjoon. [solved.ac profile](https://solved.ac/dntjcks)
-
-[![solved.ac tier and rating](https://mazassumnida.wtf/api/v2/generate_badge?boj=dntjcks)](https://solved.ac/dntjcks)
-
-![Problem-solving activity for dntjcks](https://mazandi.herokuapp.com/api?handle=dntjcks&theme=dark)
+![백준 문제 풀이 활동](https://mazandi.herokuapp.com/api?handle=dntjcks&theme=dark)
